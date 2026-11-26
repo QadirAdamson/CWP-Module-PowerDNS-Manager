@@ -2152,45 +2152,65 @@ ksort($supported_types);
 .btn-back-zones i, .btn-back-zones span {
     color: #000000 !important;
 }
-ul.nav.nav-tabs {
+.cwp-mod-tabs {
     display: flex !important;
     flex-wrap: wrap !important;
-    visibility: visible !important;
-    opacity: 1 !important;
-    margin-bottom: 20px !important;
-    border-bottom: 2px solid #ddd !important;
     list-style: none !important;
     padding: 0 !important;
+    margin: 0 0 20px 0 !important;
+    border-bottom: 2px solid #ddd !important;
+    visibility: visible !important;
+    opacity: 1 !important;
 }
-ul.nav.nav-tabs > li {
+.cwp-mod-tabs > li {
+    margin-right: 8px !important;
+    margin-bottom: 0 !important;
     display: block !important;
     visibility: visible !important;
     opacity: 1 !important;
 }
-.pdns-tab-link {
+.cwp-mod-tabs > li > a {
+    display: flex !important;
+    align-items: center !important;
+    gap: 6px !important;
     padding: 10px 18px !important;
-    display: block !important;
-    visibility: visible !important;
-    opacity: 1 !important;
     text-decoration: none !important;
     border-radius: 4px 4px 0 0 !important;
-    font-weight: bold !important;
+    font-weight: 700 !important;
+    font-size: 13px !important;
+    line-height: 1.4 !important;
+    cursor: pointer !important;
+    visibility: visible !important;
+    opacity: 1 !important;
 }
-.pdns-tab-link.active,
-.pdns-tab-link.active:hover,
-.pdns-tab-link.active:focus {
+.cwp-mod-tabs > li > a.active,
+.cwp-mod-tabs > li > a.active:hover,
+.cwp-mod-tabs > li > a.active:focus {
     background: #2f80ed !important;
+    background-color: #2f80ed !important;
+    color: #ffffff !important;
+    border: 1px solid #2f80ed !important;
+    border-bottom: none !important;
+}
+.cwp-mod-tabs > li > a.active i,
+.cwp-mod-tabs > li > a.active span {
     color: #ffffff !important;
 }
-.pdns-tab-link.active i,
-.pdns-tab-link.active span {
-    color: #ffffff !important;
-}
-.pdns-tab-link.inactive {
+.cwp-mod-tabs > li > a.inactive {
     background: #f8f9fa !important;
+    background-color: #f8f9fa !important;
     color: #333333 !important;
     border: 1px solid #ddd !important;
     border-bottom: none !important;
+}
+.cwp-mod-tabs > li > a.inactive i,
+.cwp-mod-tabs > li > a.inactive span {
+    color: #333333 !important;
+}
+.cwp-mod-tabs > li > a.inactive:hover {
+    background: #e9ecef !important;
+    background-color: #e9ecef !important;
+    color: #000000 !important;
 }
 </style>
 <div class="row" style="margin-bottom:20px;">
@@ -2243,7 +2263,7 @@ if ($db_stat) {
     $db_stat->close();
 }
 ?>
-<ul class="nav nav-tabs" style="margin-bottom:20px; border-bottom:2px solid #ddd; display:flex; list-style:none; padding:0;">
+<ul class="cwp-mod-tabs">
     <li style="margin-right:8px;">
         <a href="index.php?module=powerdns-manager&tab=zones" class="pdns-tab-link <?php echo ($tab==='zones') ? 'active' : 'inactive'; ?>">
             <i class="icon16 icomoon-icon-earth" style="<?php echo ($tab==='zones') ? 'color:#ffffff !important;' : ''; ?>"></i> DNS Zones (<?php echo count($zones); ?>)

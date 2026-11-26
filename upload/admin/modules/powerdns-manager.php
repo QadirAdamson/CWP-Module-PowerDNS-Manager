@@ -2152,18 +2152,38 @@ ksort($supported_types);
 .btn-back-zones i, .btn-back-zones span {
     color: #000000 !important;
 }
-.pdns-tab-link {
-    padding: 10px 18px;
-    display: block;
-    text-decoration: none;
-    border-radius: 4px 4px 0 0;
-    font-weight: bold;
+ul.nav.nav-tabs {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    margin-bottom: 20px !important;
+    border-bottom: 2px solid #ddd !important;
+    list-style: none !important;
+    padding: 0 !important;
 }
-.pdns-tab-link.active {
+ul.nav.nav-tabs > li {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+.pdns-tab-link {
+    padding: 10px 18px !important;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    text-decoration: none !important;
+    border-radius: 4px 4px 0 0 !important;
+    font-weight: bold !important;
+}
+.pdns-tab-link.active,
+.pdns-tab-link.active:hover,
+.pdns-tab-link.active:focus {
     background: #2f80ed !important;
     color: #ffffff !important;
 }
-.pdns-tab-link.active i {
+.pdns-tab-link.active i,
+.pdns-tab-link.active span {
     color: #ffffff !important;
 }
 .pdns-tab-link.inactive {
